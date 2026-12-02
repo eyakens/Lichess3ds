@@ -1,0 +1,29 @@
+# Build outputs
+build/
+build-*/
+build-cia/
+release/
+*.elf
+*.smdh
+*.3dsx
+*.cia
+*.zip
+*.o
+*.d
+SHA256SUMS.txt
+
+# Local secrets
+token.txt
+.env
+*.key
+*.pem
+
+# Logs and temporary files
+*.log
+assets/tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
